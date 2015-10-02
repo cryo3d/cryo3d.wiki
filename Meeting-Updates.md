@@ -1,0 +1,17 @@
+# Weekly Meeting Updates
+
+## 10/1/2015:
+* Decided to use GPL license for now. We might decide to change that if we end up making a plugin for cesium that is profitable
+* Talked about using Github pages to document instructions for how to install and test modules
+* Went over user stories
+* Brought up MarsTrek example; it seems like that is the direction we are heading in for our design
+* Talked about using Docker
+* NSIDC team mentioned they will help suggest unit testing tools
+  
+## 10/15/2015: 
+
+## 10/29/2015:
+
+## 11/12/2015:
+
+## 11/26/2015:
