@@ -1,4 +1,4 @@
-# Weekly Meeting Updates
+# Weekly Meeting Minutes
 
 ## 10/1/2015:
 * Decided to use GPL license for now. We might decide to change that if we end up making a plugin for cesium that is profitable
