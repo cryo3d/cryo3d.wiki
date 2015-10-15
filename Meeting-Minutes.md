@@ -9,6 +9,12 @@
 * NSIDC team mentioned they will help suggest unit testing tools
   
 ## 10/15/2015: 
+* Decided bi-weekly email updates are ok even if there isn't much to add
+* Went over Marstrek example; this is not open source so we won't be able to build off of it
+* Cesium Sandcastle is a good alternative to learning Cesium and examples
+* Talked about getting Slack info and pushing Kevin's example repo
+* Spoke about terriajs, this is a tool built on cesiumjs that may be helpful
+* Plan on breaking down Trello stories and going over them with NSIDC team before starting work
 
 ## 10/29/2015:
 
