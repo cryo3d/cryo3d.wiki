@@ -17,7 +17,15 @@
 * Plan on breaking down Trello stories and going over them with NSIDC team before starting work
 
 ## 10/29/2015:
+Cancelled Meeting.
 
 ## 11/12/2015:
+* Talked about Nginx for web hosting and Jekyll for blogging/posting updates
+* Discussed Pandoc for additional documentation
+* Vagrant plugin for Docker
+* NSIDC team will provide us with Map layers as soon as possible
+* Went over basic Docker usages
+* OGC/Web Mapping Services
+* Discussed Circle CI as a testing platform instead of Jenkins because it integrates with GitHub and is easier to use
 
-## 11/26/2015:
+## 12/3/2015:
