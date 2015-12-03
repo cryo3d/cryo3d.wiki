@@ -29,3 +29,10 @@ Cancelled Meeting.
 * Discussed Circle CI as a testing platform instead of Jenkins because it integrates with GitHub and is easier to use
 
 ## 12/3/2015:
+* Plan on using Yuidoc for auto-documentation 
+* Talked about scheduling a new meeting time for next semester. This current meeting is the last we will have for the rest of the semester.
+* Docker image with Nginx server is up and running. We can now pursue testing of CircleCI.
+* Will revisit overall project goals and whether everything can be accomplished once basic flight paths have been implemented
+* Oculus Rift and Google Cardboard are on the back burner.
+* By our next meeting we aim to have CircleCI integration completed.
+* Talked about potentially breaking up project into multiple repos later on as project complexity increases.
