@@ -1,1 +1,26 @@
-Welcome to the cryo3d wiki!
+**Cryo3D** is a JavaScript tool for visualizing snow and ice data in 3D. **Cryo3D** helps you bring your visualizations to life using Javascript and CesiumJS. Our goal is to combine powerful visualization with a data-driven approach to help educate and promote climate change awareness around the world.  
+
+## Resources
+
+Here are some of the resources we our using
+
+## Browser / Platform Support
+
+Stuff about browser and platform support
+
+## Installing
+
+Download the latest version here: http://cryo3d.github.io/cryo3d/
+
+## Using
+
+This is how you use our software
+
+## Modifying
+
+If you want to modify how Cryo3D is implemented, click the "Fork" button in the top-right corner of this page, and then clone your fork from the command line by replacing *username* with your GitHub username:
+
+```bash
+git clone git://github.com/username/cryo3d.git
+```
+
