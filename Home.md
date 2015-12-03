@@ -2,7 +2,7 @@
 
 ## Resources
 
-Here are some of the resources we our using
+Here are some of the resources we are using
 
 ## Browser / Platform Support
 
