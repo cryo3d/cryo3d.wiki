@@ -36,3 +36,15 @@ Cancelled Meeting.
 * Oculus Rift and Google Cardboard are on the back burner.
 * By our next meeting we aim to have CircleCI integration completed.
 * Talked about potentially breaking up project into multiple repos later on as project complexity increases.
+
+## 1/21/2016:
+* Documentation plan: Yuidoc - technical documentation for JS, user documentation on Github Pages
+* Specific documentation:
+* Docs on different roles, users and how they would interact with the system
+* Screenshots / screencasts on how to use web interface
+* GDAL
+* Talked about priorities and designations for Trello stories
+* Will work on and present progress for first few stories - flight paths
+* Sponsors will pre-select data sets for us to use and investigate
+* 
+
