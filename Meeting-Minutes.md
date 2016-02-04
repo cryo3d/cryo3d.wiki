@@ -47,4 +47,13 @@ Cancelled Meeting.
 * Will work on and present progress for first few stories - flight paths
 * Sponsors will pre-select data sets for us to use and investigate
 * 
-
+2/4/2016:
+* Demoed project with menu bar and HTML changes
+* Talked about progress with entity objects, waypoints, flightpaths, etc.
+* Have the admin login be able to switch between modes
+* WMS layer - cesium - can use GDAL to run geotiff - defer data sets for now - wait for files that integrate with Cesium
+* Defer database decision for storing flightpath/waypoints to next meeting
+* Get waypoints to work with UI first
+* Digital Elevation Model - Antarctica/Greenland - 3D data
+* Swap out Bing's terrain model with NSIDC
+* Create flightpath (admin/user), then find 2D data layers on top of existing terrain layers with Bing
