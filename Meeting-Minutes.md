@@ -46,7 +46,7 @@ Cancelled Meeting.
 * Talked about priorities and designations for Trello stories
 * Will work on and present progress for first few stories - flight paths
 * Sponsors will pre-select data sets for us to use and investigate
-* 
+
 ## 2/4/2016
 * Demoed project with menu bar and HTML changes
 * Talked about progress with entity objects, waypoints, flightpaths, etc.
