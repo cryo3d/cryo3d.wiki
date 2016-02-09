@@ -6,18 +6,18 @@
   * passing tests are green, failing tests are red
 
 ## Cryo3d Unit Tests
-#### Running the tests
-* navigate to the root directory of our project
-* you may need to run `npm install` to make sure all dependencies are installed, do this within the `static/` directory
-* make sure you have the chrome browser
-* run `karma start`
-
 ####Dependencies
 * jasmine
 * jasmine-core
 * karma
 * karma-jasmine
 * karma-chrome-launcher
+
+#### Running the tests
+* navigate to the root directory of our project
+* you may need to run `npm install` to make sure all dependencies are installed, do this within the `static/` directory
+* make sure you have the chrome browser
+* run `karma start`
 
 #### Adding more unit tests
 All tests must be written using the Jasmine framework and placed in the static/Tests directory
