@@ -6,9 +6,11 @@
   * passing tests are green, failing tests are red
 
 ### Installing Karma
+* cd into your cryo3d directory
 * Run 
 ```
-npm install karma
+$ npm install karma
+$ npm install -g 
 ```
 
 ## Cryo3d Unit Tests
