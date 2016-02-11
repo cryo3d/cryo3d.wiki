@@ -5,6 +5,9 @@
 * open SpecRunner.html in the browser
   * passing tests are green, failing tests are red
 
+### Installing Karma
+* Run     npm install karma
+
 ## Cryo3d Unit Tests
 ####Dependencies
 * jasmine
