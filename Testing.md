@@ -7,11 +7,18 @@
 
 ### Installing Karma & Jasmine
 * cd into your cryo3d directory
-* Run 
 ```
-$ npm install karma
+$ npm install karma --save-dev
+$ npm install karma-jasmine karma-chrome-launcher --save-dev
 $ npm install -g karma-cli
+```
+cd into your static directory
+```
 $ npm install -g jasmine
+```
+Run
+```
+$ karma start
 ```
 
 ## Cryo3d Unit Tests
