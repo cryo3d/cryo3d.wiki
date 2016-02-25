@@ -65,4 +65,4 @@ Takes care of spawning the processes that run the PHP scripts, also takes care o
 
 ### Okay cool...so how do I actually start our web-app?
 EXACTLY the same as before, just do `./run.sh` from the project's root directory.
-If it doesn't work, make sure you have the updated Dockerfile and run.sh, and also all of the new files I listed above.
+If it doesn't work, make sure you have the updated Dockerfile and run.sh, and also all of the new files I listed above. Try pulling from the develop branch to ensure you have the most up to date changes. If it STILL doesn't work, contact me (Annie) and I will help you!
