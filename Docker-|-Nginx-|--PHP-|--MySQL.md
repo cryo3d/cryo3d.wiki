@@ -1,19 +1,22 @@
 ### What do all of these fancy things mean?
-#####Nginx
+####Nginx
 Nginx is an HTTP and reverse proxy server, it is what serves up our webpages and handles HTTP requests.
 
-#####PHP
+####PHP
 PHP is a server-side scripting language designed for web development, it is what allows us to perform server-side tasks such as handling a database, creating/modifying files on the server, etc.
 
-#####MySQL
+####MySQL
 An open-source relational database management system, how we will be storing flightpaths, waypoints, user data, etc.
 
 ### How do these get incorporated with our web-app's Docker container?
-PHP and MySQL are both considered 'internet applications'. Docker images that help provide these services already exist.
+PHP and MySQL are both considered 'internet applications'. Docker images that help provide these services already exist:
 * nmcteam/php56
 * sameersbn/mysql 
+
 The above Docker images can be found on Docker hub, and will be pulled and linked to our Docker container using the `run.sh` script.
-#####run.sh
+
+####run.sh
+
 
     echo "Stopping all Docker containers..."
     docker stop $(docker ps -a -q);
@@ -51,13 +54,13 @@ The above Docker images can be found on Docker hub, and will be pulled and linke
 First the script removes and kills all running Docker containers (the first time I ran this I had to kill and restart the docker daemon). Then it pulls down the Docker images for the PHP and MySQL services. Then we build our some-content-nginx image which will be the Nginx server that serves our web application. Then we will perform a few `docker run` commands that will start the Docker containers for our web-app, PHP, and MySQL images. The script links these containers together and then serves our index.html web page at `localhost:8080`
 
 ### What the heck are all these files for?
-#####Dockerfile
+####Dockerfile
 Our Dockerfile starts by pulling down from phusion/baseimage, which is a version of Ubuntu that is helpful for handling asynchronous web requests on Nginx. It also installs Nginx and configures it to point to our web-app's directory.
-#####vhost.conf
+####vhost.conf
 Creates the virtual host for our Nginx server. It helps configure some server settings like what port to listen to requests on, the root directory of our project, and how to run PHP scripts when the user requests them.
-#####start.sh
+####start.sh
 Automatically executes when we perform the docker run command,this script starts the Nginx server.
-#####php-fpm.conf
+####php-fpm.conf
 Takes care of spawning the processes that run the PHP scripts, also takes care of pooling these requests. 
 
 ### Okay cool...so how do I actually start our web-app?
