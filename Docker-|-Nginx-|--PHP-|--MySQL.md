@@ -1,4 +1,7 @@
-### What do all of these fancy things mean?
+##LEMP Stack
+So basically what we have here is what the web dev community calls the **LEMP** stack which stands for Linux, Nginx ("Engine X"), PHP, and MySQL.
+
+## What do all of these fancy things mean?
 ####Nginx
 Nginx is an HTTP and reverse proxy server, it is what serves up our webpages and handles HTTP requests.
 
@@ -8,7 +11,7 @@ PHP is a server-side scripting language designed for web development, it is what
 ####MySQL
 An open-source relational database management system, how we will be storing flightpaths, waypoints, user data, etc.
 
-### How do these get incorporated with our web-app's Docker container?
+## How do these get incorporated with our web-app's Docker container?
 PHP and MySQL are both considered 'internet applications'. Docker images that help provide these services already exist:
 * nmcteam/php56
 * sameersbn/mysql 
@@ -53,7 +56,7 @@ The above Docker images can be found on Docker hub, and will be pulled and linke
 
 First the script removes and kills all running Docker containers (the first time I ran this I had to kill and restart the docker daemon). Then it pulls down the Docker images for the PHP and MySQL services. Then we build our some-content-nginx image which will be the Nginx server that serves our web application. Then we will perform a few `docker run` commands that will start the Docker containers for our web-app, PHP, and MySQL images. The script links these containers together and then serves our index.html web page at `localhost:8080`
 
-### What the heck are all these files for?
+## What the heck are all these files for?
 ####Dockerfile
 Our Dockerfile starts by pulling down from phusion/baseimage, which is a version of Ubuntu that is helpful for handling asynchronous web requests on Nginx. It also installs Nginx and configures it to point to our web-app's directory.
 ####vhost.conf
@@ -63,7 +66,7 @@ Automatically executes when we perform the docker run command,this script starts
 ####php-fpm.conf
 Takes care of spawning the processes that run the PHP scripts, also takes care of pooling these requests. 
 
-### Okay cool...so how do I actually start our web-app?
+## Okay cool...so how do I actually start our web-app?
 EXACTLY the same as before, just do `./run.sh` from the project's root directory.
 If it doesn't work, make sure you have the updated Dockerfile and run.sh, and also all of the new files I listed above. Try pulling from the develop branch to ensure you have the most up to date changes. If it STILL doesn't work, contact me (Annie) and I will help you!
 
