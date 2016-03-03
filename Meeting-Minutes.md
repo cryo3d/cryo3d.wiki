@@ -57,3 +57,11 @@ Cancelled Meeting.
 * Digital Elevation Model - Antarctica/Greenland - 3D data
 * Swap out Bing's terrain model with NSIDC
 * Create flightpath (admin/user), then find 2D data layers on top of existing terrain layers with Bing
+
+## 3/3/2016
+* Talked about docker back end changes with php and mysql
+* Specified and prioritized trello stories to continue working on
+* Talked about solving layers issue
+* Moved up story for Oculus Rift to higher priority
+* Testing framework moved to QUnit from Jasmine/Karma
+* Demo for docker
