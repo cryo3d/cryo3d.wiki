@@ -14,7 +14,7 @@ Download the latest version here: http://cryo3d.github.io/cryo3d/
 
 ## Using
 
-This is how you use our software
+###Initial Setup
 
 ## Modifying
 
