@@ -14,7 +14,8 @@ Download the latest version here: http://cryo3d.github.io/cryo3d/
 
 ## Using
 
-   #Initial Setup
+[Follow the Setup directions.  ](https://github.com/cryo3d/cryo3d/blob/master/setup.md)
+
 
 ## Modifying
 
