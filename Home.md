@@ -14,7 +14,7 @@ Download the latest version here: http://cryo3d.github.io/cryo3d/
 
 ## Using
 
-##Initial Setup
+   #Initial Setup
 
 ## Modifying
 
