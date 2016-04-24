@@ -1,4 +1,4 @@
-**Cryo3D** is a JavaScript tool for visualizing snow and ice data in 3D. **Cryo3D** helps you bring your visualizations to life using Javascript and CesiumJS. Our goal is to combine powerful visualization with a data-driven approach to help educate and promote climate change awareness around the world.  
+**Cryo3D** is a JavaScript tool for visualizing snow and ice data in 3D. **Cryo3D** helps you bring your virtual reality visualizations to life using Javascript and CesiumJS. Our goal is to combine powerful visualization with a data-driven approach to help educate and promote climate change awareness around the world.  
 
 ## Resources
 
