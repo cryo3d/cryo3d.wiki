@@ -6,7 +6,8 @@ Here are some of the resources we are using
 
 ## Browser / Platform Support
 
-Stuff about browser and platform support
+Currently, because Cryo3D uses the Oculus Rift, it only works in Firefox.  Download the latest version here: https://www.mozilla.org/en-US/firefox/new/
+
 
 ## Installing
 
