@@ -8,7 +8,7 @@ layerPickerModal.js – functions to instantiate the slider menu used for adjust
 
 ###Format for adding layers (in layers.js)
 
-####WMTS Example:
+#####WMTS Example:
 ```javascript
 var aquaSeaIce = layers.addImageryProvider(new Cesium.WebMapTileServiceImageryProvider({
     url: "//map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2016-03-27&layer=MODIS_Aqua_Sea_Ice",
@@ -29,8 +29,8 @@ aquaSeaIce.alpha = 1.0;
 * Grab the URL from the website – you may have to look in the Network section of the browser's Developer Tools to find the WMTS or related link
   * For an example, see the [NASA Worldview MODIS_Terra_Snow_Cover](https://map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover&tilematrixset=EPSG4326_500m&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image%2Fpng&TileMatrix=0&TileCol=0&TileRow=0) data spread
 * Take what you need from that URL, in this case only through the layer name, removing the http: 
-  ```javascript
-  //map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover"
+  ```
+  //map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover
   ```
 * Check the original URL for the tileMatrixSetID (e.g. "EPSG4326_1km"), format (e.g. "image/png"), and any other formatting options that are needed for the particular layer service
 * Set the default alpha value to be within the range 0.0-1.0, depending on how transparent you want it (1.0 being opaque)
@@ -40,19 +40,19 @@ aquaSeaIce.alpha = 1.0;
 ```javascript
 layerPickerModalToggle()
 ```
-Shows and hides the slider menu on click
+* Shows and hides the slider menu on click
 ```javascript
 addLayerToggleOption(label, layerName, minValue, maxValue, stepValue, defaultValue)
 ```
-Instantiates a slider bar, links the layer to it, and gives it a label
+* Instantiates a slider bar, links the layer to it, and gives it a label
 ```javascript
 updateLayerAlpha(layerName, value)
 ```
-Sets the layer alpha value to the value passed in to the function
+* Sets the layer alpha value to the value passed in to the function
 
 ###Other data and functions
 
-####Attempt at adding GLIMS data:
+#####Attempt at adding GLIMS data:
 
 ```javascript
 var glacierData = layers.addImageryProvider(new Cesium.WebMapServiceImageryProvider({
