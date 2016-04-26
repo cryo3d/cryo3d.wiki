@@ -62,7 +62,10 @@ var glacierData = layers.addImageryProvider(new Cesium.WebMapServiceImageryProvi
 glacierData.alpha = 0.5;
 ```
 
-Gives error: "ERROR: Cross-Origin Resource Sharing (no Access-Control-Allow-Origin header)"  
+Gives error: 
+```javascript
+ERROR: Cross-Origin Resource Sharing (no Access-Control-Allow-Origin header)
+```
 
-You can reference this data at [GLIMS.org](https://www.glims.org/maps/glims)
+You can reference this data at [GLIMS.org](https://www.glims.org/maps/glims).
 For an example of the GLIMS WMS service available, see this [GLIMS WMS tile](http://www.glims.org/mapservice?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=true&LAYERS=wgi_points&CRS=EPSG%3A3857&STYLES=&WIDTH=1167&HEIGHT=1017&BBOX=-11023510.415200116%2C-4152293.6083030845%2C-5314581.646636872%2C822839.6887224675).
