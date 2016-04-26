@@ -44,11 +44,11 @@ layerPickerModalToggle()
 ```javascript
 addLayerToggleOption(label, layerName, minValue, maxValue, stepValue, defaultValue)
 ```
-* Instantiates a slider bar, links the layer to it, and gives it a label
+* Instantiates a slider bar, links a layer to it, and gives it a label
 ```javascript
 updateLayerAlpha(layerName, value)
 ```
-* Sets the layer alpha value to the value passed in to the function
+* Sets the layer alpha value to the value passed in to the function, which will be increments of 0.1 between 0.0 and 1.0
 
 ###Other data and functions
 
@@ -63,7 +63,7 @@ glacierData.alpha = 0.5;
 ```
 
 Gives error: 
-```javascript
+```
 ERROR: Cross-Origin Resource Sharing (no Access-Control-Allow-Origin header)
 ```
 
