@@ -10,19 +10,19 @@ layerPickerModal.js – functions to instantiate the slider menu used for adjust
 
 #####WMTS Example:
 ```javascript
-var aquaSeaIce = layers.addImageryProvider(new Cesium.WebMapTileServiceImageryProvider({
-    url: "//map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2016-03-27&layer=MODIS_Aqua_Sea_Ice",
-    layer: "MODIS_Aqua_Sea_Ice",
+var terraSnowCover = layers.addImageryProvider(new Cesium.WebMapTileServiceImageryProvider({
+    url: "//map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover",
+    layer: "MODIS_Terra_Snow_Cover",
     style: "",
     format: "image/png",
-    tileMatrixSetID: "EPSG4326_1km",
+    tileMatrixSetID: "EPSG4326_500m",
     maximumLevel: 8,
     tileWidth: 256,
     tileHeight: 256,
     tilingScheme: gibs.GeographicTilingScheme()
 }));
 
-aquaSeaIce.alpha = 1.0;
+terraSnowCover.alpha = 1.0;
 ```
 
 * Push a new ImageryProvider onto the layers array instantiated at the top of the file
@@ -32,7 +32,7 @@ aquaSeaIce.alpha = 1.0;
   ```
   //map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover
   ```
-* Check the original URL for the tileMatrixSetID (e.g. "EPSG4326_1km"), format (e.g. "image/png"), and any other formatting options that are needed for the particular layer service
+* Check the original URL for the tileMatrixSetID (e.g. "EPSG4326_500m"), format (e.g. "image/png"), and any other formatting options that are needed for the particular layer service
 * Set the default alpha value to be within the range 0.0-1.0, depending on how transparent you want it (1.0 being opaque)
 
 
