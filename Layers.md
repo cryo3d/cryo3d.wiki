@@ -26,18 +26,29 @@ aquaSeaIce.alpha = 1.0;
 ```
 
 * Push a new ImageryProvider onto the layers array instantiated at the top of the file
-* Grab the URL from the NASA GIBS Worldview website; an example is: "//map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover&tilematrixset=EPSG4326_500m&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image%2Fpng&TileMatrix=0&TileCol=0&TileRow=0"
-* Take what you need from that URL; in this case up through the layer name: "//map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover"
-* Check the original URL for the tileMatrixSetID ("EPSG4326_1km"), format ("image/png"), and any other formatting options that are needed for the particular layer service
+* Grab the URL from the website – you may have to look in the Network section of the browser's Developer Tools to find the WMTS or related link
+  * For an example, see the [NASA Worldview MODIS_Terra_Snow_Cover](https://map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover&tilematrixset=EPSG4326_500m&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image%2Fpng&TileMatrix=0&TileCol=0&TileRow=0) data spread
+* Take what you need from that URL, in this case only through the layer name, removing the http: 
+  ```javascript
+  //map1a.vis.earthdata.nasa.gov/wmts-geo/wmts.cgi?TIME=2014-03-30&layer=MODIS_Terra_Snow_Cover"
+  ```
+* Check the original URL for the tileMatrixSetID (e.g. "EPSG4326_1km"), format (e.g. "image/png"), and any other formatting options that are needed for the particular layer service
 * Set the default alpha value to be within the range 0.0-1.0, depending on how transparent you want it (1.0 being opaque)
 
 
 ###Functions for adjusting layers (in layerPickerModal.js)
 ```javascript
-layerPickerModalToggle() – shows and hides the slider menu on click
-addLayerToggleOption(label, layerName, minValue, maxValue, stepValue, defaultValue) – instantiates a slider bar, links the layer to it, and gives it a label
-updateLayerAlpha(layerName, value) – sets the layer alpha value to the value passed in to the function
+layerPickerModalToggle()
 ```
+Shows and hides the slider menu on click
+```javascript
+addLayerToggleOption(label, layerName, minValue, maxValue, stepValue, defaultValue)
+```
+Instantiates a slider bar, links the layer to it, and gives it a label
+```javascript
+updateLayerAlpha(layerName, value)
+```
+Sets the layer alpha value to the value passed in to the function
 
 ###Other data and functions
 
