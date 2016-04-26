@@ -2,8 +2,8 @@
 
 ###Layers files
 
-* layers.js – contains the array of data layers pulled from the NASA GIBS repository
-* layerPickerModal.js – functions to instantiate the slider menu used for adjusting the alpha value of each layer
+* _layers.js_ – contains the array of data layers pulled from the NASA GIBS repository
+* _layerPickerModal.js_ – functions to instantiate the slider menu used for adjusting the alpha value of each layer
 
 
 ###Format for adding layers (in layers.js)
