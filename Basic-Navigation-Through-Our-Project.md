@@ -19,5 +19,8 @@
 
 ## Testing
 Testing is incomplete and not rather useful. While Cesium allows you to set variables upon creation, later access of those variables return inconsistent and usuable types. For example, setting VR-Mode = true an then trying to access it later will spit out lines of XML as opposed to a boolean value. 
-* `Tests\qunit.html` - Edit this file to modify how the web based testing suite looks. 
-* `Tests\tests.js` - Add additional Qunit tests here.
+* `static\Tests\qunit.html` - Edit this file to modify how the web based testing suite looks. 
+* `static\Tests\tests.js` - Add additional Qunit tests here.
+
+## Oculus 
+* `static\Javascript\initViewer` - This file describes the basics of what the globe will look like. For example you can modify whether the timeline widget is visible or not. Change the 'vrButton' variable to true to enable VR Mode. This will show up as a button on the bottom right of the screen. Note: This Oculus plugin is only supported on Firefox browsers. 
