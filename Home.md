@@ -13,9 +13,14 @@ Cryo3D works in all browsers. However, Oculus Rift functionality only works in F
 
 Download the latest version here: http://cryo3d.github.io/cryo3d/
 
-## Using
+## Usage
 
-[Follow the Setup directions.  ](https://github.com/cryo3d/cryo3d/blob/master/setup.md)
+1. Start docker quickstart terminal. (Download Docker and setup if you haven't already)
+2. Clone the repo.
+3. Verify that you have a vhost.conf file in the static folder. If you are developing on linux, change the server_name to localhost. Otherwise, you will need to find your DockerHost variable and set the server_name to this value. 
+4. Type in  `bash run.sh -r` . To see a list of runflag options type in `bash run.sh` However, for most uses you should only need the -r option.
+
+[Click here for extra detail on the Setup directions and run script.  ](https://github.com/cryo3d/cryo3d/blob/master/setup.md)
 
 
 ## Modifying
