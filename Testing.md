@@ -1,39 +1,11 @@
-## Cesium Js API Tests
-#### Running the tests
-* navigate to the root directory of our project
-* change into the Specs directory `cd Specs`
-* open SpecRunner.html in the browser
-  * passing tests are green, failing tests are red
 
-### Installing Karma & Jasmine
-* cd into your cryo3d directory
-```
-$ npm install karma --save-dev
-$ npm install karma-jasmine karma-chrome-launcher --save-dev
-$ npm install -g karma-cli
-```
-* cd into your static directory
-```
-$ npm install -g jasmine
-```
-* Run
-```
-$ karma start
-```
+Testing support for Cryo3D is currently incomplete. Unit testing is currently implemented with Qunit. 
 
-## Cryo3d Unit Tests
-####Dependencies
-* jasmine
-* jasmine-core
-* karma
-* karma-jasmine
-* karma-chrome-launcher
+To run the tests, start the web server with the standard command:
+`./run.sh -r`  
 
-#### Running the tests
-* navigate to the root directory of our project
-* you may need to run `npm install` to make sure all dependencies are installed, do this within the `static/` directory
-* make sure you have the chrome browser
-* run `karma start`
+Then open a browser and navigate to localhost/Tests/qunit.html. Note, depending on your OS you may need to replace localhost with the DockerHost address. 
 
-#### Adding more unit tests
-All tests must be written using the Jasmine framework and placed in the static/Tests directory
+Add more tests to the tests.js file in the static\Tests folder. 
+
+
