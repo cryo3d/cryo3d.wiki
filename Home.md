@@ -2,7 +2,7 @@
 
 ## Modifying Cryo3D
 
-For explanations of important files and basic navigation of the Cryo3D code base, please follow these instructions.  
+For explanations of important files and basic navigation of the Cryo3D code base, [please follow these instructions](https://github.com/cryo3d/cryo3d/wiki/Basic-Navigation-Through-Cryo3D).  
 
 ## Browser / Platform Support
 
