@@ -23,7 +23,7 @@ Download the latest version here: http://cryo3d.github.io/cryo3d/
 [Here's some extra help on basic setup, cloning, pushing changes, and using Docker/Nginx  ](https://github.com/cryo3d/cryo3d/blob/master/setup.md)
 
 
-## Modifying
+## Making changes
 
 If you want to modify how Cryo3D is implemented, click the "Fork" button in the top-right corner of this page, and then clone your fork from the command line by replacing *username* with your GitHub username:
 
